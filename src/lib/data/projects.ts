@@ -8,6 +8,8 @@ export type Project = {
   github: string;
   live: string | null;
   status: "live" | "in-development";
+  /** Real screenshot of the live product — see public/projects/. Never a stock/generic image. */
+  image: string;
 };
 
 // Real, currently-shipping projects only — no placeholder/fabricated
@@ -31,6 +33,7 @@ export const projects: Project[] = [
     github: "https://github.com/Adarsh-9182/nutritiscan-ai",
     live: "https://nutritiscan.com",
     status: "live",
+    image: "/projects/nutritiscan.png",
   },
   {
     slug: "llm-chat",
@@ -47,5 +50,6 @@ export const projects: Project[] = [
     github: "https://github.com/Adarsh-9182/llm-chat",
     live: "https://llm-chat-sage.vercel.app",
     status: "live",
+    image: "/projects/llm-chat.png",
   },
 ];
